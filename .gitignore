@@ -40,3 +40,5 @@
 # debug information files
 *.dwo
 .DS_Store
+test/assignments/hellocs/hello.dSYM/Contents/Info.plist
+test/assignments/hellocs/hello.dSYM/Contents/Resources/Relocations/aarch64/hello.yml
