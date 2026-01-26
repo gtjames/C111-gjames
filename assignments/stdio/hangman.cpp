@@ -1,9 +1,11 @@
 #include <iostream>
 #include <string>
+#include <format>
+#include "color.h"
 
 using namespace std;
 
-    string q0 =
+    string q0 = 
                 "  +---+\n"
                 "  |   |\n"
                 "      |\n"
@@ -60,6 +62,7 @@ using namespace std;
                 "      |\n"
                 "=========\n";
 void printStage(int stage) {
+    cout << RESET << "\033[4"s + to_string(stage) + "m";
     cout << "\nStage " << stage << ":" << endl;
     switch (stage) {
         case 0:
